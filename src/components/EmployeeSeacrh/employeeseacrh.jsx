@@ -7,6 +7,7 @@ function EmployeeSearch() {
     const [input, setInputData] = useState("")
     const navigate = useNavigate()
 
+
     const handleSearch = async (e) => {
         e.preventDefault();
         if (!input) return;
