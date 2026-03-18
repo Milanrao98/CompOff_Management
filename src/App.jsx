@@ -1,6 +1,6 @@
 import { BrowserRouter, Route, Routes } from 'react-router-dom'
 import Navbar from './components/navbar/Navbar.jsx'
-import EmployeeSearch from './components/EmployeeSeacrh.jsx/employeeseacrh.jsx'
+import EmployeeSearch from './components/EmployeeSeacrh/employeeseacrh.jsx'
 import Home from './components/HomePage/Home.jsx'
 import EmployeeDetails from './components/Employeedetails/Employeedetails.jsx'
 import AddEmployeeData from './components/AddEmployeeData/AddEmployeeData.jsx'
