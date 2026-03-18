@@ -1,5 +1,5 @@
 import { useState } from "react"
-import { db } from '../../firebase'; 
+import { db } from "/src/firebase.js"; 
 import { collection, query, where, getDocs } from "firebase/firestore";
 import { useNavigate } from "react-router-dom";
 
