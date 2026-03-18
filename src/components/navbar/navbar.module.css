@@ -1,0 +1,13 @@
+.navbar{
+    background-color: greenyellow;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+.navbar h1{
+    border: 1px solid black;
+    color:rgb(77, 77, 197);
+    cursor: pointer;
+}
+
