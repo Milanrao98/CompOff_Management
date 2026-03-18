@@ -1,5 +1,5 @@
 import { useParams } from 'react-router-dom';
-import { db } from '../../firebase';
+import { db } from "/src/firebase.js";
 
 import { useState, useEffect } from 'react';
 
